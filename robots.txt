@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anandracky2306.github.io/intl-mksports-com-2/sitemap.xml
